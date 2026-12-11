@@ -1,0 +1,56 @@
+
+  "version": 1,
+  "courseTitle": "Satya Academy Masterclass",
+  "instructorName": "Damal Satyaban",
+  "instructorSubtitle": "Course Support",
+  "unlockHeader": "Payment For Unlock All Video's",
+  "currencySymbol": "$",
+  "anchorPrice": 148,
+  "salePrice": 199,
+  "playProductId": "satya_complete_course_199",
+  "promoLabel": "Promo Video",
+  "purchasesPaused": false,
+  "announcementText": "",
+  "lessons": [
+    {
+      "id": 1,
+      "moduleNumber": 1,
+      "moduleTitle": "Module 1 • Foundation",
+      "title": "Welcome & Course Roadmap",
+      "description": "Overview of the complete Satya Academy masterclass, learning path, and how to get the most out of every video.",
+      "durationSeconds": 260,
+      "isFreePreview": true,
+      "keyTakeaway": "Understand the 4-stage roadmap from fundamentals to shipping production projects."
+    },
+    {
+      "id": 2,
+      "moduleNumber": 1,
+      "moduleTitle": "Module 1 • Foundation",
+      "title": "Core Principles & Setup",
+      "description": "Step-by-step workspace setup, essential tools, and mental models used by top creators and engineers.",
+      "durationSeconds": 540,
+      "isFreePreview": false,
+      "keyTakeaway": "Configure a distraction-free, high-velocity workflow from day one."
+    },
+    {
+      "id": 3,
+      "moduleNumber": 2,
+      "moduleTitle": "Module 2 • Core Mastery",
+      "title": "Designing Clean Architecture",
+      "description": "How to structure real-world projects cleanly so they remain fast, scalable, and effortless to maintain.",
+      "durationSeconds": 720,
+      "isFreePreview": false,
+      "keyTakeaway": "Separate UI, state management, and persistence layers cleanly."
+    },
+    {
+      "id": 4,
+      "moduleNumber": 2,
+      "moduleTitle": "Module 2 • Core Mastery",
+      "title": "Interactive UI & Visual Polish",
+      "description": "Craft crisp typography, spacing systems, responsive layouts, and delightful micro-interactions.",
+      "durationSeconds": 615,
+      "isFreePreview": false,
+      "keyTakeaway": "Apply consistent visual hierarchy, touch targets, and smooth transitions."
+    }
+  ]
+}
